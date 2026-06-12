@@ -1,0 +1,40 @@
+{
+  "name": "minimax-llm-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that exposes the MiniMax M3 LLM API to MCP-compatible clients over stdio and SSE.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "minimax-llm-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "dotenv": "^17.4.2",
+    "express": "^4.22.2",
+    "gpt-tokenizer": "^3.4.0",
+    "zod": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.25",
+    "@types/node": "^22.10.0",
+    "@vitest/coverage-v8": "^3.2.6",
+    "tsup": "^8.3.5",
+    "typescript": "^5.6.3",
+    "vitest": "^3.2.6"
+  }
+}
